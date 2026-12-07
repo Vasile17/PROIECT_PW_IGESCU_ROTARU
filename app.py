@@ -1,0 +1,1 @@
+print("Salut, acesta este proiectul meu de la cursul de Programare Web!")
